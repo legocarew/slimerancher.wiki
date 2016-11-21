@@ -4,7 +4,7 @@ this will be updated with new info as it comes.
 
 [Slimes](https://github.com/legocarew/slimerancher/wiki/Slimes)
 
-[Food]()
+[Food](https://github.com/legocarew/slimerancher.wiki.git)
 
 [Areas]()
 
