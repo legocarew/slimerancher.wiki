@@ -6,8 +6,8 @@ this will be updated with new info as it comes.
 
 [Food](https://github.com/legocarew/slimerancher/wiki/Food)
 
-[Areas](https://github.com/legocarew/slimerancher/wiki/Areas/_edit)
+[Areas](https://github.com/legocarew/slimerancher/wiki/Areas)
 
-[Resources](https://github.com/legocarew/slimerancher/wiki/Resources/_edit)
+[Resources](https://github.com/legocarew/slimerancher/wiki/Resources)
 
-[Slime science]()
+[Slime science](https://github.com/legocarew/slimerancher/wiki/Slime Science)
