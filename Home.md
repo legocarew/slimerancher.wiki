@@ -6,7 +6,7 @@ this will be updated with new info as it comes.
 
 [Food](https://github.com/legocarew/slimerancher/wiki/Food)
 
-[Areas]()
+[Areas](https://github.com/legocarew/slimerancher/wiki/Areas/_edit)
 
 [Resources]()
 
