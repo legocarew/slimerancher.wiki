@@ -8,6 +8,6 @@ this will be updated with new info as it comes.
 
 [Areas](https://github.com/legocarew/slimerancher/wiki/Areas/_edit)
 
-[Resources]()
+[Resources](https://github.com/legocarew/slimerancher/wiki/Resources/_edit)
 
 [Slime science]()
