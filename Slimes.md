@@ -12,3 +12,8 @@ Not much to worry about with the pink slime. They're soft, squishy, very happy t
 
 ###Plortonomics:
 Pink plorts are a great 'multipurpose generic substance' used to manufacture everything from food products to household cleaners. Everywhere on earth, people are eating burgers, sweetening their coffees or scrubbing their floors with pink plort products. That's some serious versatility!
+
+###Diet
+All food
+###Favorite
+None
