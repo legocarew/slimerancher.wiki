@@ -33,8 +33,4 @@ The dangers of a rock slime should be fairly obvious: their rocky crown is sharp
 __Plortonomics__
 Rock plorts are prized for being a key component in the production of 'blue metal,' an amazing alloy that's stronger than titanium and lighter than plastic. Because of its amazing strength, blue metal is often a key component in the hulls of light-speed capable starships, synthetic appendages, and protective holophone cases.
 
-__Diet:__ Veggies
-
-__Favorite:__ Heart Beet
-__Base Plort Value:__ 15
-__Lethality:__ Rock tumble, Spiky Top
+__Diet:__ Veggies __Favorite:__ Heart Beet __Base Plort Value:__ 15 __Lethality:__ Rock tumble, Spiky Top
