@@ -16,4 +16,5 @@ Pink plorts are a great 'multipurpose generic substance' used to manufacture eve
 ###Diet: All food
 ###Favorite: None
 ###Base Plort Value: 7
-###Lethalty: No lethalty
+###Lethalty: No lethalty  
+bfdrd
