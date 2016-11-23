@@ -17,3 +17,7 @@ Pink plorts are a great 'multipurpose generic substance' used to manufacture eve
 __Favorite:__ None
 __Base Plort Value:__ 7
 __Lethality:__ No lethality
+
+
+
+###Rock Slime
