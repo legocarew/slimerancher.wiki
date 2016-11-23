@@ -20,4 +20,4 @@ __Lethality:__ No lethality
 
 
 
-###Rock Slime
+###Rock Slime <img align="right" src="http://vignette2.wikia.nocookie.net/slimerancher/images/2/2a/Rock_Slime.png/revision/latest?cb=20160626104246">
