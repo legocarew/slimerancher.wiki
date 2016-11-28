@@ -33,7 +33,7 @@ Rock plorts are prized for being a key component in the production of 'blue meta
 
 __Diet:__ Veggies __Favorite:__ Heart Beet __Base Plort Value:__ 15 __Lethality:__ Rock tumble, Spiky Top
 
-###Phosphor Slime <img align="right" src="http://vignette2.wikia.nocookie.net/slimerancher/images/2/2a/Rock_Slime.png/revision/latest?cb=20160626104246">
+###Phosphor Slime <img align="right" src="">
 
 __Slimeology:__
 
